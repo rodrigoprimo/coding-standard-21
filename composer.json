@@ -2,7 +2,7 @@
   "name": "forkrefactor/coding-standard",
   "description": "PcComponentes Coding Standard for PHP_CodeSniffer complements Consistence Coding Standard by providing sniffs with additional checks.",
   "license": "MIT",
-  "type": "library",
+  "type": "phpcodesniffer-standard",
   "autoload": {
     "psr-4": {
       "CodingStandard\\": "src"
